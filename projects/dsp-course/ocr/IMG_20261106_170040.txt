@@ -1,0 +1,28 @@
+"00010000" WHEN BCDIN="10110" ELSE
+END BEHAVE;
+7.秒表与时钟切换模块
+代码同模块 5
+ins125
+JREF2
+QIEHUANSHIZHONG
+NUX29
+INP(1..01
+8.键盘处理模块：
+: JKFF :CLK
+KEYI
+INP.
+Sinch
+n0135
+CLK_OUT
+an Jian chu li buten
+Xiusaifen
+HEIXIDR
+CNT
+INP
+0.4.0.
+RStN
+COUT
+1811421
+9. LED 控制模块:
+iQ0O Neo10
+2026.11.06 17:00

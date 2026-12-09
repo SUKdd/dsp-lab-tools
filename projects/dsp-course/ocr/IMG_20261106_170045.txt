@@ -1,0 +1,30 @@
+4.01
+833124
+Yp..01
+HENTA
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+USE ieee.std_logic_unsigned.all
+ENTITY smg IS
+PORT（
+: IN STD_LOGIC_VECTOR(3 DOWNTO O);
+SW
+seg_out : OUT STD_LOGIC_VECTOR(6 DOWNTO 0)
+);
+END smg;
+ARCHITECTURE trans OF smg IS
+SIGNAL seg_in : STD_LOGIC_VECTOR(7 DOWNTO O);
+BEGIN
+PROCESS (sW)
+BEGIN
+CASE sW IS
+WHEN"0000" =>
+seg_in(7 D0WNTO 0) <= "00111111";
+WHEN"0001" =>
+seg_in(7 D0WNTO 0) <= "00000110";
+WHEN"0010" =>
+seg_in(7 DOWNTO 0) <= "01011011";
+WHEN"0011" =>
+seg_in(7 DOWNTO 0) <= "01001111";
+iQ00 Ne010
+2026.11.06 17:00

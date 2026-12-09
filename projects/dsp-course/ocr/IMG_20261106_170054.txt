@@ -1,0 +1,38 @@
+END PROCESS;
+END BEHAVE;
+END IF;
+1.．顶层功能仿真：
+波形仿真
+2.复位/触控仿真：
+(3)计数模块：
+END IF;
+QH<=QH+1;
+END IF;
+ELSE
+END IF;
+Master Tmtfa, 0.ps
+END IF;
+tiarne
+10000.8
+SXDOOOX
+ELSE
+60
+BX
+Vaie &t
+COUT<='O';
+QL<=QL+1;
+1609m
+3600
+240元
+320085
+240.0ns
+SUDOZE
+430.C.15
+ntenvat /746.35 ns
+400.0n%
+480.0ns
+8000
+720.0M
+800.0.n5
+iQ00 Neo10
+2026.11.06 17:00

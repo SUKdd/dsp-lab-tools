@@ -1,0 +1,34 @@
+WHEN"0101"=>
+WHEN"0110"=>
+seg_in(7DOWNTO0)<="01111101;
+WHEN"0111"=>
+WHEN"1000"=>
+seg_in(7DOWNTO0)<="01111111;
+WHEN"1001"=>
+seg_in(7DOWNTO0)<="01100111";
+WHEN"1010"=>
+seg_in(7DOWNTO0)<="01110111";
+WHEN"1011"=>
+seg_in(7DOWNTO0)<="01111100";
+WHEN"1100"=>
+seg_in(7DOWNTO0)<="00111001";
+WHEN"1101"=>
+seg_in(7DOWNTO0)<="01011110";
+WHEN"1110"=>
+seg_in(7DOWNTO0)<="01111001";
+WHENOTHERS=>
+seg_in(7 DOWNTO0)<="ZZZZZZZZ";
+ENDCASE;
+ENDPROCESS;
+seg_out<=NOT(seg_in(6 DOWNTO 0);
+ENDtrans;
+10.时钟与定时时间比较模块：
+COMPARE
+A[23..0]
+SPGEO
+B|23..0]
+COME3.O)
+inst39
+shizhonebiduibuten
+iQOO Neo10
+2026.11.06 17:00

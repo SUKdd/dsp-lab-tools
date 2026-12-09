@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="301.333mm" viewBox="0 0 900 1130" version="1.1">
+<rect x="0" y="0" width="900" height="1130" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f1f1f"/></marker></defs>
+<rect x="60" y="24" width="780" height="92" rx="10" ry="10" fill="#DCE9F7" stroke="#1F4E79" stroke-width="2"/>
+<text x="450.0" y="60" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#12345A" text-anchor="middle">① 选题</text>
+<text x="450.0" y="94" font-family="Microsoft YaHei" font-size="19" fill="#1F1F1F" text-anchor="middle">确定待分离信号：30Hz、150Hz、600Hz 三正弦叠加</text>
+<line x1="450.0" y1="118" x2="450.0" y2="152" stroke="#1f1f1f" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="60" y="162" width="780" height="92" rx="10" ry="10" fill="#DCE9F7" stroke="#1F4E79" stroke-width="2"/>
+<text x="450.0" y="198" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#12345A" text-anchor="middle">② 频谱分析</text>
+<text x="450.0" y="232" font-family="Microsoft YaHei" font-size="19" fill="#1F1F1F" text-anchor="middle">对信号做 FFT，读出各分量的频率与幅值</text>
+<line x1="450.0" y1="256" x2="450.0" y2="290" stroke="#1f1f1f" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="60" y="300" width="780" height="92" rx="10" ry="10" fill="#DCE9F7" stroke="#1F4E79" stroke-width="2"/>
+<text x="450.0" y="336" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#12345A" text-anchor="middle">③ 确定指标</text>
+<text x="450.0" y="370" font-family="Microsoft YaHei" font-size="19" fill="#1F1F1F" text-anchor="middle">由分量分布确定通带、阻带与过渡带（Ap=1dB，As=60dB）</text>
+<line x1="450.0" y1="394" x2="450.0" y2="428" stroke="#1f1f1f" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="60" y="438" width="780" height="92" rx="10" ry="10" fill="#DCE9F7" stroke="#1F4E79" stroke-width="2"/>
+<text x="450.0" y="474" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#12345A" text-anchor="middle">④ 选窗与阶数</text>
+<text x="450.0" y="508" font-family="Microsoft YaHei" font-size="19" fill="#1F1F1F" text-anchor="middle">选 Kaiser 窗，用 kaiserord 求阶数 N、截止频率 Wn 与 β</text>
+<line x1="450.0" y1="532" x2="450.0" y2="566" stroke="#1f1f1f" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="60" y="576" width="780" height="92" rx="10" ry="10" fill="#DCE9F7" stroke="#1F4E79" stroke-width="2"/>
+<text x="450.0" y="612" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#12345A" text-anchor="middle">⑤ 设计系数</text>
+<text x="450.0" y="646" font-family="Microsoft YaHei" font-size="19" fill="#1F1F1F" text-anchor="middle">用 fir1 生成 FIR 单位脉冲响应 h(n)</text>
+<line x1="450.0" y1="670" x2="450.0" y2="704" stroke="#1f1f1f" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="60" y="714" width="780" height="92" rx="10" ry="10" fill="#DCE9F7" stroke="#1F4E79" stroke-width="2"/>
+<text x="450.0" y="750" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#12345A" text-anchor="middle">⑥ 滤波</text>
+<text x="450.0" y="784" font-family="Microsoft YaHei" font-size="19" fill="#1F1F1F" text-anchor="middle">用 filter 实现滤波，剔除前 ceil(N/2) 点暂态</text>
+<line x1="450.0" y1="808" x2="450.0" y2="842" stroke="#1f1f1f" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="60" y="852" width="780" height="92" rx="10" ry="10" fill="#DCE9F7" stroke="#1F4E79" stroke-width="2"/>
+<text x="450.0" y="888" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#12345A" text-anchor="middle">⑦ 频谱对比</text>
+<text x="450.0" y="922" font-family="Microsoft YaHei" font-size="19" fill="#1F1F1F" text-anchor="middle">比较滤波前后的波形与幅频特性，核对阻带衰减</text>
+<line x1="450.0" y1="946" x2="450.0" y2="980" stroke="#1f1f1f" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="60" y="990" width="780" height="92" rx="10" ry="10" fill="#DCE9F7" stroke="#1F4E79" stroke-width="2"/>
+<text x="450.0" y="1026" font-family="Microsoft YaHei" font-size="25" font-weight="bold" fill="#12345A" text-anchor="middle">⑧ 结果分析</text>
+<text x="450.0" y="1060" font-family="Microsoft YaHei" font-size="19" fill="#1F1F1F" text-anchor="middle">确认分量分离效果，分析误差来源并给出结论</text>
+</svg>
