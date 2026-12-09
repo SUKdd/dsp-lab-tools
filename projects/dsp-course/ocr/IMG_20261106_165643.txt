@@ -1,0 +1,49 @@
+长春理工大学实习报告
+①星示驱动模次.
+hbrry lele :
+ent'ty smg
+Sw : in strlgfc-vecort 3 downto 0);
+开、,转
+rt?
+d smy:
+prosess (sw)
+beg M
+oase sw is
+when n oono" =)
+Seg- In (T omto D)<: " o0opoll 0
+whm  opol"=)
+ 001"=)
+!ic1. 6)0, => (0 1umop L)u)
+Seoj
+when
+Se-in( Tdounto O) ce "ojn ooi" f
+Si<= ,01,, y7m
+when others =)
+end chse.
+end process :
+作属理：将丝新致查我表转孩为
+珍段送隆乡（α-g1直技范动双巧管协多段发克，从所药拥区一数学，
+③在键辆入外理模攻.
+entrty dwt is
+er dwt ,
+S'gnnt cvT : Std-(sgt c- vertor l3 domto  ):
+Signsl Q-TF z std- (ogrc ;
+Rr: prD ceSSE RST , Q-TF ,TR).
+if (PST=(0' R &-TF='T') thenQ<='0,
+MS (TR'EVENT AND TR=II')hen
+end prg;f:k(1r
+CnTc=(0+hs=>"0');"B_Fc=""=
+Wnt': pro cess (cilc -)
+T((NT=*"1001")thtn
+beg'n
+if(Q =(0')then
+As(f( Clk'Event ANp CLk?I') then
+erd if:
+NT < CN+L :
+erd -f)
+end process :
+'S04 -A424, p0
+作原理；有格到TR上升，出-国之免度雨电脉，同
+好态劲内新升致云，诊脉中在计致公计品自动乐，效房带降了降机
+iQOO Neo10
+2026.11.06 16:56

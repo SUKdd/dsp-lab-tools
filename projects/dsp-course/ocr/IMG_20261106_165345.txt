@@ -1,0 +1,27 @@
+RH,低4位赋给QL
+时夜高,持续时钟
+清夏,并中生进位信号
+进位(QH+1)
+0) ca<='0
+SE(1 - OUT<= SEG_ IN ; 0END TRAMS:
+END CASE : PROCESS;
+. 0000000 . ->NI- S = SHI0 NHM
+WHEN" (00I'=> SEG
+1作原理
+码,输出:SEG1-DUTL6:DI控制数码管格段 SEG-DVT Lb:D 分别对应段 a,
+>NT- AS ≤., 0001,NHM
+b,C.d,e,f.g 表亦.‘b'素灭
+WHEN"D1I" SEG - IN
+AROHI TECTURE
+代码：
+输入4位=迟制数 SW) L3:DJ (D-15)译器根据输入值查找对应的7段
+TRANS DT SMG.IS
+长春理工大学实习报告
+"1100110"
+.0110000 ..
+1111401
+1110000
+,lolloll
+1101
+iQ00 Neo10
+2026.11.06 16:53

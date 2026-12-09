@@ -1,0 +1,22 @@
+13.打印有关仿真支件及伤真液形固
+END BEHAVE:
+END PRO CEN ;
+PROCE( INP,SEL)
+EGIN
+EL<=;
+END ;
+I (SEL='O') THEN
+BEGIN
+Y<=INp(1);
+END MUX ];
+(<=InP(0);
+LIDRARY IEEE;
+TEEE
+SI nxOw
+E.STD-LOGIC-UNSIGNED .ALL;
+A:IN BIT;
+莫现秒表与时钟切换
+(- Mo : )
+长春理工大
+习报告
+2026.11.06 16:55

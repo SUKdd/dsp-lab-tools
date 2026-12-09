@@ -1,0 +1,35 @@
+分钟修改和分钟计时部分
+小时计时
+007[4.0]
+JRFF2
+LenT24
+inst63 25
+Rst_n
+Di[4..0].
+Diz:07
+CLK_1HZ*:
+":'DO0]
+Q[4..0]
+cout
+LC N T60:
+nst6666
+instA.
+Rsten.
+D1[7..0]
+LOAD
+Rstin
+Di7.0)
+inst2222
+BC DiN[4..0]
+Do[7, 0]
+:Q43.:0]
+QH[3.0]
+cout
+INP0
+BcDou t(7..0]
+CLK AND
+insts
+rst
+(NP 2[7.0]
+iQ00 Neo10
+2026.11.06 16:57

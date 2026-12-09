@@ -1,0 +1,33 @@
+秒表和时钟切换开关模块
+时钟部分
+CLK
+100a
+RSTN
+RSIN
+CLK
+CLH_OUT
+CUK OUT
+RSIN
+COUT
+inetivi
+clk
+RST_N
+CUK
+Thz
+Clk Thz
+ins12hh
+RSTN
+CLK
+clk_ihz
+RSTN
+CLR
+CLK OUT
+CLK_OUT
+KE
+RST_N
+CLK
+CLK OUT
+COUY
+HZ
+iQ0O Neo10
+2026.11.0616:58

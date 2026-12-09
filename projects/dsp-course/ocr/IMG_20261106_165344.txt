@@ -1,0 +1,40 @@
+比较输入A和 Bt是否相等
+工作原理
+END BEHAVE 
+ARCHITECTURE
+工作原理
+PROCESS LINP,SEL) BEGIN
+S1GNAL SEL : STD_ LDGIC: BEGIN SEL<-A';
+ARCHITECTURE
+(3)秒泰勿时钟切换模块
+此时 COVT='o'
+-005
+代码
+COVT=l ,
+工作原理
+1880619
+异与复位,RST_N=D时;QH和L都清
+800-
+4标准。
+既HAVE 
+6190898-
+平整堆放，
+BEHAVE OF MVX4824 1S
+码放高度
+(4)时钟分定时比较模块
+则 L=L1,
+6190898
+F COMPARE
+整堆放，
+BEHAVE'
+长春理
+防伪查询：
+END IF: END PRDCEsS; END
+码放高度不宜超过1.
+如果A=B则EQ输出,砚EQ输出''
+((0 ONMO ) W= H (,,=S)I
+型材
+DoWNTo 0); CoOUT<='o':
+((     =>  (,I,-)IS
+iQ00 Ne010
+2026.11.06 16:53

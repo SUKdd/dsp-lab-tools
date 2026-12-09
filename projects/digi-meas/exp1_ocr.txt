@@ -1,0 +1,30 @@
+﻿VDD
+5 ． OV
+SIA
+键 =A
+键 = B
+R2
+1 kQ
+1 kQ
+S3C
+1 kQ
+VDb
+S4D
+1 kQ
+15
+4511BD 5V
+U3
+厶 8 C 0 E G H
+R5
+200Q
+R6
+200p
+000
+R8
+2000
+R9
+2000
+RI 0
+2000
+RI 1
+200p

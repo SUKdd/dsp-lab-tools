@@ -1,0 +1,35 @@
+长春理工大学实习报告
+项层原理国1T作后理：
+u)
+这入校人计的灰，家现时与，自动循环计数。
+entrt
+beg
+各授驶电路工作原理政代码：
+①时核计数核块.
+LIRAPY. 1EEE :
+USE 1EE6. SIV-LaC_ Ib4All ;
+use ieee · Std -loy c - unsigned .{ill;
+entity ntbois
+Porf C clk , RST-N, EN: Std_log'C;
+QL, &H: BufFER std_(ogic-Vettor(3 downto 0) :
+Cait :'g std-logic);
+tnd cnt bo,
+archrteitnre behave of Cntbo ts
+RST-N ='O' THEN
+QHC:" p00o" L<="pD
+(EN=1') thin,
+if(&L="l0pl')+henQL<:"0000'
+(f(h="01g)+henQhc:"o090"
+cont <='1',
+end if :
+QH<= Qtl :
+nd if :
+el se
+1+70 :770
+erd'f 
+end 'f :
+end rf:
+ grocess:
+end 'behave;
+iQO0 Neo10
+2026.11.0616:56

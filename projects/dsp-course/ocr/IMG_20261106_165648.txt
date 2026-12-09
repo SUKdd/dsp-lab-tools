@@ -1,0 +1,36 @@
+长春理工大学实习报台
+entity muxibs i's
+A:in std-logic
+er m1bs:
+architcture behave of mux bs t's
+101 Bo-p4s -jas yuhs
+. sel <:n :
+IMP( dodp D))
+Yc= INp (甘 dormto B):
+[f spl ='o)thin
+(se(i}') then
+els
+ond proass:
+end behaVl ;
+①定时/闲种度攻·
+entrty Compnre 广题！
+EQ : out Std- lwg(c):
+end Wmpare;
+archrtecture behave of cwmpure is
+End behavl:y
+作属理;持该比孩当乱财间 A 与定时润B。两者相等于,孤生于
+高融发修号，用于点充LED
+S)  hLWo
+portL RSTN,LuNp,k : (n Sfd dogrc
+l : m std- togic-vectorc 4
+domp 0):
+tnd L4
+archrtectnve art of L24 's
+begrn
+process ( clk ,RST-N)
+beyn if LRST-M='0') then PO<= "00000"
+end:
+gnd Draess :
++ CLOD) n D
+iQ00 Ne010
+2026.11.0616:56

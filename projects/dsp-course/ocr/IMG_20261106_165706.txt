@@ -1,0 +1,23 @@
+时钟部分
+修改分钟按键处理部分
+切换时钟
+秒表计时每隔60s给分钟
+JRFF2
+ChTes
+in25
+RSTN
+CLK
+RST_N
+OLK
+RSTN
+CLK
+R&TN
+ClK
+aL[3.0]
+QH3.0
+COUT
+CLK_OUT
+CLK_OUT
+CLK OUT
+iQ0O Neo10
+2026.11.06 16:57

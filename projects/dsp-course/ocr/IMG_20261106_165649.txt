@@ -1,0 +1,50 @@
+长春理工大学实习报告
+ONT IpO iS
+entrty
+wwt: out std logrcl;
+end cNT lo0 :
+process C ulk  RST-Iv.
+bugrn
+bigni
+RST_N='o' then
+Qh<="0000"- Ql<z 1"p00.")
+eisif, rsrny -cgdedge cclk) +hen
+iEN'j)then
+4L<= "0000"
+(QL=(!/0 01') then
+_学期
+(aH=" 00l")thinBh(= "0000",
+第一跨作
+ut<='l':
+ondrf :
+se
+trd if 'else
+:1+0:7
+1作厚理,这是1 100进判计教多,显孙表功能
+endf :
+mdif:
+核其伤构nTb-麦,但计教死图 0-
+endif :
+end process :
+end hehave :
+①辅助功能授块·
+Intrhy muxy brt is
+port( : in std (egrt ;
+Yt : out. std _logici
+ in brt>
+:(h) -4S   
+end mnx21 brt:
+behave of mux2(bit is
+Archttecture
+sel  bit i
+gnol
+begtn
+provessS ( iNp -SEu
+rf (sel ='0'+htn Yc-INP;
+bey m
+工作原湿：这是一送1数择岁,根奶控器
+nd proless:
+效时在
+gnd behave;
+iQ00 Neo10
+2026.11.06 16:56

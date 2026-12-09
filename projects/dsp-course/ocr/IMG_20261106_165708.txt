@@ -1,0 +1,33 @@
+CIKAT
+暂停
+修改小时的按键处理部分
+修改分钟
+小时的时钟选择器
+CLHZ
+小时输出一次
+JKFF
+D170
+CLK
+AN
+CLEN
+inst4
+PE
+MUX21E
+8535
+JKFF2
+DIO.01
+CLK
+LOAD
+RST N
+UKFF
+INP
+90
+24 小时 bcd 转换
+MUX21
+INPI1..0)]
+CNT2
+BCDOUTIZ.0
+KFE
+CLY
+iQ00 Neo10
+2026.11.06 16:57

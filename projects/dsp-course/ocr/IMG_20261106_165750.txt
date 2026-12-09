@@ -1,0 +1,35 @@
+时间修改部分
+irst1357
+12 小时 BCD 转换
+CLK
+D[4.0]
+时钟比较部分
+JKFF2
+00114.0
+SM G[23.
+[O"EE]WO]
+nst2000
+LCNT24
+Di[4. 0)
+rstn
+D11[4.0]
+014.0)
+ shi zhong bi du bufen.
+CLK 1Hz
+COMPARE
+inst3
+日[23.0]
+A23 . 0]
+inst0987
+L24
+D[4..0]
+LO AD
+rstn
+:LCNT24
+nsto10
+BC DiN[4.0]
+DO[4..0]
+BC DOU T(7. .0]
+001[4.0]
+iQ00 Neo10
+2026.11.06 16:57

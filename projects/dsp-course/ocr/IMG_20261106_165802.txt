@@ -1,0 +1,34 @@
+别院
+长春
+233412334
+小时的时钟选择器
+按键修改分钟
+Snitch
+修改小时按键处理部分
+JKFf.
+inst36
+MUX216it
+h35
+IND
+inst31
+CAN
+inst1 421
+inst25
+CNT60
+CNT24
+INP1[1.0]
+RST_N
+CLK
+inst4680
+MUX21
+INP[1..0]
+QL[3.. 0]
+QH[3. 0]
+COUT
+Cout
+Q[4..0]
+JKFF'CLK
+JKFF2
+[4..0]
+iQ00 Neo10
+2026.11.06 16:58

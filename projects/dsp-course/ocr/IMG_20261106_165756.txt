@@ -1,0 +1,25 @@
+院业号名
+类别
+学生
+长春
+闹钟定时部分
+inst1422
+CNT24
+inst40
+CNT60
+inst34
+RstN
+CNT60
+RSTN
+Q[4.0]
+COUT
+QL[3.0]
+QH[3..0]
+COUT
+QL[3.. 0]
+QH[3..0]
+COM[20.16]
+COM15.121
+COME
+iQ00 Neo10
+2026.11.06 16:57
